@@ -87,6 +87,45 @@ body{position:relative}
 .dd text{font:700 34px Caveat,"Segoe Script","Bradley Hand",cursive;fill:var(--accent);stroke:none}.dd .f{fill:var(--accent)}
 :root:not([data-skin="python"]):not([data-skin="node"]):not([data-skin="react"]) .dt-d,:root[data-skin="python"] .dt-p,:root[data-skin="node"] .dt-n,:root[data-skin="react"] .dt-r{display:block}
 @media (max-width:760px){.dd.x{display:none!important}.dd{width:70px!important;opacity:.28}}
+.mas{position:absolute;left:34px;top:3px;width:92px;height:56px;transform:translateY(-100%) rotate(-2deg);z-index:3;pointer-events:none}
+.mas svg{display:none;width:100%;height:100%;overflow:visible;filter:url(#rough)}
+.mas .h{fill:color-mix(in srgb,var(--accent) 22%,var(--panel));stroke:var(--ink);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+.mas .a{fill:none;stroke:var(--accent);stroke-width:2.2;stroke-linecap:round}
+.mas .eyes{transform-box:fill-box;transform-origin:center;animation:blk 5.6s infinite}
+@keyframes blk{0%,91%,100%{transform:scaleY(1)}94.5%{transform:scaleY(.08)}}
+:root:not([data-skin="python"]):not([data-skin="node"]):not([data-skin="react"]) .ms-d,:root[data-skin="python"] .ms-p,:root[data-skin="node"] .ms-n,:root[data-skin="react"] .ms-r{display:block}
+@media (max-width:760px){.mas{left:18px;width:74px;height:45px}}
+@media (prefers-reduced-motion:reduce){.mas .eyes{animation:none}}
+.mn{position:absolute;display:none;width:158px;align-items:center;gap:6px;color:var(--muted);font:700 1.3rem/1.05 Caveat,"Segoe Script","Bradley Hand",cursive;opacity:.8}
+.mn svg{flex:none}.mn svg path{fill:none;stroke:var(--accent);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.mn.l{right:calc(50% + 476px);text-align:right}.mn.r{left:calc(50% + 476px)}.mn.r svg{transform:scaleX(-1);order:-1}
+@media (max-width:1239px){.mn{display:none!important}}
+.tree{position:relative;height:236px;margin:-1px 0 -50px;pointer-events:none}
+.tree svg{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible}
+.tree #tg{filter:url(#rough)}.tree .gg{filter:url(#rough)}
+.tree .br,.tree .tk{fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;opacity:.8}
+.tree .br.b2{stroke-width:1.2;opacity:.4}.tree .bk{fill:none;stroke:var(--ink);stroke-width:1.2;stroke-linecap:round;opacity:.5}
+.tree .tw{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linecap:round;opacity:.7}.tree .tl{fill:none;stroke:var(--accent);stroke-width:1.4;opacity:.85}
+.tree .vn{fill:none;stroke:var(--accent);stroke-width:1.2;stroke-linecap:round}.tree .lf.on .vn{stroke:var(--panel)}
+.tree .fin{opacity:0;animation:fin .6s ease forwards}@keyframes fin{to{opacity:1}}
+.tree .mirg{opacity:.5;pointer-events:none;filter:url(#ripple)}.tree .mirg *{pointer-events:none}
+.tree .rp{fill:none;stroke:var(--accent);stroke-width:1.4;stroke-linecap:round;animation:rip 3.6s ease-in-out infinite alternate}@keyframes rip{from{transform:translateX(-7px)}to{transform:translateX(7px)}}
+.tree .tk{stroke-width:4.2}.tree .gr{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;opacity:.5}
+.tree .br.lock{stroke-dasharray:5 7;opacity:.5}
+.tree .grow{stroke-dasharray:var(--l);stroke-dashoffset:var(--l);animation:grow .9s ease forwards}
+@keyframes grow{to{stroke-dashoffset:0}}
+.tree .lf{pointer-events:auto;cursor:pointer}
+.tree .lf path.lp{fill:color-mix(in srgb,var(--panel) 60%,transparent);stroke:var(--accent);stroke-width:2}
+.tree .lf:hover path.lp{fill:color-mix(in srgb,var(--accent) 30%,transparent)}
+.tree .lf.on path.lp{fill:var(--accent)}
+.tree .lf.on .lp,.tree .lf.pop .fl{transform-box:fill-box;transform-origin:50% 100%;animation:pop .5s ease}
+@keyframes pop{0%{transform:scale(.4)}60%{transform:scale(1.2)}100%{transform:scale(1)}}
+.tree .fl{display:none}.tree .lf.open .fl{display:block}.tree .lf.open path.lp{display:none}
+.tree .fl circle{fill:var(--accent);stroke:var(--ink);stroke-width:1.4}.tree .fl .c{fill:#ffd43b}
+.tree .tx{font:700 15px Caveat,"Segoe Script","Bradley Hand",cursive;fill:var(--muted)}
+@media (max-width:999px){.tree{display:none}}
+@media (min-width:1000px){.tchips{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}.tchips button{width:100%;padding:6px 2px;text-align:center;font-size:.78rem}}
+@media (prefers-reduced-motion:reduce){.tree .rp,.tree .fin{animation:none;opacity:inherit}.tree .grow{animation:none;stroke-dashoffset:0}.tree .lf.on .lp,.tree .lf.pop .fl{animation:none}}
 .shelf{counter-reset:b -1}
 :root{--cur:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M3 2v20l5.2-4.6 3.3 7.6 3-1.3-3.3-7.4H19z' fill='%237C95FF' stroke='%230B1620' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") 3 2,auto}
 :root[data-skin="python"]{--cur:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M3 2v20l5.2-4.6 3.3 7.6 3-1.3-3.3-7.4H19z' fill='%23FFD43B' stroke='%230B1620' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") 3 2,auto}
@@ -195,6 +234,18 @@ pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:400 .88rem/1.65 "J
 <svg class="dd dt-r" viewBox="0 0 100 100" style="left:4%;top:64%;width:100px;transform:rotate(-4deg)" focusable="false"><text x="50" y="62" text-anchor="middle">props</text></svg>
 <svg class="dd dt-r x" viewBox="0 0 100 100" style="right:3%;top:79%;width:110px;transform:rotate(8deg)" focusable="false"><ellipse cx="50" cy="50" rx="44" ry="17"/><ellipse cx="50" cy="50" rx="44" ry="17" transform="rotate(60 50 50)"/><ellipse cx="50" cy="50" rx="44" ry="17" transform="rotate(120 50 50)"/><circle class="f" cx="50" cy="50" r="4"/></svg>
 <svg class="dd dt-r" viewBox="0 0 100 100" style="left:3%;top:90%;width:100px;transform:rotate(-6deg)" focusable="false"><text x="50" y="62" text-anchor="middle">JSX</text></svg>
+<div class="mn dt-d l" style="top:22%;transform:rotate(-3deg)"><span>// works on my machine</span><svg viewBox="0 0 60 36" width="46" height="28" focusable="false"><path d="M3 30C18 6 40 6 54 24M54 24L44 22M54 24L52 14"/></svg></div>
+<div class="mn dt-d r" style="top:46%;transform:rotate(3deg)"><span>TODO: ship it</span><svg viewBox="0 0 60 36" width="46" height="28" focusable="false"><path d="M3 30C18 6 40 6 54 24M54 24L44 22M54 24L52 14"/></svg></div>
+<div class="mn dt-d l" style="top:70%;transform:rotate(-2deg)"><span>no bugs here (probably)</span><svg viewBox="0 0 60 36" width="46" height="28" focusable="false"><path d="M3 30C18 6 40 6 54 24M54 24L44 22M54 24L52 14"/></svg></div>
+<div class="mn dt-p l" style="top:22%;transform:rotate(-3deg)"><span>import antigravity</span><svg viewBox="0 0 60 36" width="46" height="28" focusable="false"><path d="M3 30C18 6 40 6 54 24M54 24L44 22M54 24L52 14"/></svg></div>
+<div class="mn dt-p r" style="top:46%;transform:rotate(3deg)"><span># TODO: refactor</span><svg viewBox="0 0 60 36" width="46" height="28" focusable="false"><path d="M3 30C18 6 40 6 54 24M54 24L44 22M54 24L52 14"/></svg></div>
+<div class="mn dt-p l" style="top:70%;transform:rotate(-2deg)"><span>indentation matters!</span><svg viewBox="0 0 60 36" width="46" height="28" focusable="false"><path d="M3 30C18 6 40 6 54 24M54 24L44 22M54 24L52 14"/></svg></div>
+<div class="mn dt-n l" style="top:22%;transform:rotate(-3deg)"><span>npm i happiness</span><svg viewBox="0 0 60 36" width="46" height="28" focusable="false"><path d="M3 30C18 6 40 6 54 24M54 24L44 22M54 24L52 14"/></svg></div>
+<div class="mn dt-n r" style="top:46%;transform:rotate(3deg)"><span>// async, trust me</span><svg viewBox="0 0 60 36" width="46" height="28" focusable="false"><path d="M3 30C18 6 40 6 54 24M54 24L44 22M54 24L52 14"/></svg></div>
+<div class="mn dt-n l" style="top:70%;transform:rotate(-2deg)"><span>node_modules: 400 MB</span><svg viewBox="0 0 60 36" width="46" height="28" focusable="false"><path d="M3 30C18 6 40 6 54 24M54 24L44 22M54 24L52 14"/></svg></div>
+<div class="mn dt-r l" style="top:22%;transform:rotate(-3deg)"><span>useEffect(coffee)</span><svg viewBox="0 0 60 36" width="46" height="28" focusable="false"><path d="M3 30C18 6 40 6 54 24M54 24L44 22M54 24L52 14"/></svg></div>
+<div class="mn dt-r r" style="top:46%;transform:rotate(3deg)"><span>// why did it re-render?</span><svg viewBox="0 0 60 36" width="46" height="28" focusable="false"><path d="M3 30C18 6 40 6 54 24M54 24L44 22M54 24L52 14"/></svg></div>
+<div class="mn dt-r l" style="top:70%;transform:rotate(-2deg)"><span>key props, always</span><svg viewBox="0 0 60 36" width="46" height="28" focusable="false"><path d="M3 30C18 6 40 6 54 24M54 24L44 22M54 24L52 14"/></svg></div>
 </div>
 <div class="wrap">
 <div class="top"><div class="skins" role="group" aria-label="Theme"><button type="button" data-s="" aria-pressed="true">Default</button><button type="button" data-s="python" aria-pressed="false">🐍 Python</button><button type="button" data-s="node" aria-pressed="false">⬢ Node.js</button><button type="button" data-s="react" aria-pressed="false">⚛ React</button></div><button id="theme" type="button">Light/dark</button></div>
@@ -209,12 +260,14 @@ pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:400 .88rem/1.65 "J
 </header>
 
 <main>
+<div class="mas" aria-hidden="true"><svg class="ms-d" viewBox="0 0 90 56" focusable="false"><path class="h" d="M20 56V30C20 20 28 16 45 16C62 16 70 20 70 30V56Z"/><path class="a" d="M45 16V6"/><circle class="h" cx="45" cy="4" r="3"/><g class="eyes"><circle cx="36" cy="34" r="6" fill="#fff" stroke="#111" stroke-width="1.4"/><circle cx="54" cy="34" r="6" fill="#fff" stroke="#111" stroke-width="1.4"/><circle cx="37" cy="35" r="2.6" fill="#111"/><circle cx="55" cy="35" r="2.6" fill="#111"/></g><path class="a" d="M39 46Q45 50 51 46"/><path class="h" d="M16 56C16 49 20 46 24 46C28 46 32 49 32 56Z"/><path class="h" d="M58 56C58 49 62 46 66 46C70 46 74 49 74 56Z"/></svg><svg class="ms-p" viewBox="0 0 90 56" focusable="false"><path class="h" d="M14 56C14 30 28 14 45 14C62 14 76 30 76 56Z"/><path class="a" d="M24 28Q30 24 36 28M54 28Q60 24 66 28"/><g class="eyes"><circle cx="35" cy="34" r="6" fill="#fff" stroke="#111" stroke-width="1.4"/><circle cx="55" cy="34" r="6" fill="#fff" stroke="#111" stroke-width="1.4"/><circle cx="36" cy="35" r="2.6" fill="#111"/><circle cx="56" cy="35" r="2.6" fill="#111"/></g><path class="a" d="M45 44V52M45 52L41 55M45 52L49 55"/><path class="h" d="M16 56C16 49 20 46 24 46C28 46 32 49 32 56Z"/><path class="h" d="M58 56C58 49 62 46 66 46C70 46 74 49 74 56Z"/></svg><svg class="ms-n" viewBox="0 0 90 56" focusable="false"><path class="h" d="M45 6L76 24V56H14V24Z"/><g class="eyes"><circle cx="35" cy="34" r="6" fill="#fff" stroke="#111" stroke-width="1.4"/><circle cx="55" cy="34" r="6" fill="#fff" stroke="#111" stroke-width="1.4"/><circle cx="36" cy="35" r="2.6" fill="#111"/><circle cx="56" cy="35" r="2.6" fill="#111"/></g><path class="a" d="M39 46Q45 50 51 46"/><path class="h" d="M16 56C16 49 20 46 24 46C28 46 32 49 32 56Z"/><path class="h" d="M58 56C58 49 62 46 66 46C70 46 74 49 74 56Z"/></svg><svg class="ms-r" viewBox="0 0 90 56" focusable="false"><path class="h" d="M16 56C16 30 28 16 45 16C62 16 74 30 74 56Z"/><ellipse class="a" cx="45" cy="28" rx="30" ry="9" transform="rotate(-8 45 28)"/><circle cx="45" cy="19" r="2.4" fill="var(--accent)"/><g class="eyes"><circle cx="36" cy="36" r="6" fill="#fff" stroke="#111" stroke-width="1.4"/><circle cx="54" cy="36" r="6" fill="#fff" stroke="#111" stroke-width="1.4"/><circle cx="37" cy="37" r="2.6" fill="#111"/><circle cx="55" cy="37" r="2.6" fill="#111"/></g><path class="a" d="M39 48Q45 52 51 48"/><path class="h" d="M16 56C16 49 20 46 24 46C28 46 32 49 32 56Z"/><path class="h" d="M58 56C58 49 62 46 66 46C70 46 74 49 74 56Z"/></svg></div>
 <div class="note" aria-hidden="true"><span>psst, type help</span><svg viewBox="0 0 60 56" width="46" height="42" focusable="false"><path class="ar" d="M6 6C26 0 46 14 40 42"/><path class="ar" d="M40 42L30 33M40 42L49 31"/></svg></div>
 <section class="term" id="term" aria-label="Interactive terminal">
 <div class="tout" id="tout" role="log" aria-live="polite"></div>
 <div class="tline"><label class="tp" for="tin">mohamed@adel:~$</label><input id="tin" class="tin" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="Type a command and press Enter"></div>
 <div class="tchips" id="tchips" aria-label="Quick commands"></div>
 </section>
+<div class="tree" id="tree" aria-hidden="true"><svg id="treesvg" focusable="false"></svg></div>
 </main>
 
 <footer class="foot">
@@ -260,12 +313,12 @@ pwd:function(){return ["/home/mohamed/portfolio"]},
 exit:function(){return ['<span class="td">logout: you can stay as long as you like. Type help to continue.</span>']}
 };
 function sudo(a){if(a.join(" ").toLowerCase()==="hire mohamed")return ['<span class="td">[sudo] password for recruiter: ********</span>','<span class="tp">Access granted.</span> Preparing the offer letter ...','Just kidding, but this link works: <a href="mailto:'+esc(D.contact.email)+'?subject='+encodeURIComponent("Let\u2019s work together")+'">'+esc(D.contact.email)+'</a>'];return ['<span class="te">recruiter is not in the sudoers file. This incident will be reported.</span>']}
-function chips(){[].forEach.call(document.querySelectorAll("#tchips button"),function(b){var l=b.dataset.c==="classified";b.classList.toggle("lock",l&&missing().length>0);b.classList.toggle("open",l&&missing().length===0)})}
+function chips(){if(window.treeUpdate)window.treeUpdate();[].forEach.call(document.querySelectorAll("#tchips button"),function(b){var l=b.dataset.c==="classified";b.classList.toggle("lock",l&&missing().length>0);b.classList.toggle("open",l&&missing().length===0)})}
 function run(raw){var s=raw.trim();line(P+esc(raw));
 if(s){hist.push(s);hi=hist.length;var a=s.split(/\s+/),c=a[0].toLowerCase(),r=a.slice(1),o;
-if(c==="clear"){tout.innerHTML="";chips();return}
+if(c==="clear"){seen.clear=1;tout.innerHTML="";chips();return}
 if(c==="cat"){var n=(r[0]||"").toLowerCase().replace(/\.txt$/,"");if(!r[0])o=["usage: cat <file>"];else if(need.indexOf(n)>-1||n==="classified"){c=n}else o=["cat: "+esc(r[0])+": No such file or directory"]}
-if(!o){if(need.indexOf(c)>-1)seen[c]=1;
+if(!o){if(need.indexOf(c)>-1)seen[c]=1;if(c==="help")seen.help=1;
 if(c==="theme"){var th=(r[0]||"").toLowerCase();if(THEMES.indexOf(th)<0)o=["usage: theme default|python|node|react"];else{var cur=document.documentElement.dataset.skin||"";if(cur===(th==="default"?"":th))o=["theme: already using "+th];else{o=["theme: switching to "+th+" ..."];swap(th==="default"?"":th)}}}
 else if(c==="echo")o=[esc(r.join(" "))];
 else if(c==="sudo")o=sudo(r);
@@ -312,6 +365,50 @@ c.globalAlpha=k*.5;c.lineWidth=1.2+k*.9;c.beginPath();c.moveTo(a.x,a.y);c.lineTo
 c.globalAlpha=k*.22;c.lineWidth=.8;c.beginPath();c.moveTo(a.x+.9,a.y+.7);c.lineTo(b.x+.9,b.y+.7);c.stroke()}
 c.globalAlpha=1;raf=pts.length?requestAnimationFrame(draw):0}
 document.addEventListener("mousemove",function(e){var l=pts[pts.length-1];if(l&&Math.hypot(e.clientX-l.x,e.clientY-l.y)<3)return;pts.push({x:e.clientX+(Math.random()-.5)*1.8,y:e.clientY+(Math.random()-.5)*1.8,t:performance.now()});if(!raf)raf=requestAnimationFrame(draw)})})();
+(function(){var NS="http://www.w3.org/2000/svg",tw=document.getElementById("tree"),sv=document.getElementById("treesvg"),CM=["about","experience","skills","education","contact","classified","help","clear"],rm=matchMedia("(prefers-reduced-motion: reduce)").matches,rt=0,seed=11;
+function R(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646}
+function mk(n,a,p){var e=document.createElementNS(NS,n),k;for(k in a)e.setAttribute(k,a[k]);(p||sv).appendChild(e);return e}
+function grow(e,d){if(rm)return;var l=Math.ceil(e.getTotalLength());e.style.setProperty("--l",l);e.setAttribute("class",e.getAttribute("class")+" grow");e.style.animationDelay=d+"s"}
+function fade(e,d){if(rm)return;e.setAttribute("class",e.getAttribute("class")+" fin");e.style.animationDelay=d+"s"}
+function bz(t,a){var u=1-t;return [u*u*u*a[0]+3*u*u*t*a[2]+3*u*t*t*a[4]+t*t*t*a[6],u*u*u*a[1]+3*u*u*t*a[3]+3*u*t*t*a[5]+t*t*t*a[7]]}
+function twig(g,p,ang,len,d,jx,jy){var ex=p[0]+Math.cos(ang)*len,ey=p[1]+Math.sin(ang)*len,mx=(p[0]+ex)/2+jx,my=(p[1]+ey)/2+jy,e=mk("path",{"class":"tw",d:"M"+p[0].toFixed(1)+" "+p[1].toFixed(1)+"Q"+mx.toFixed(1)+" "+my.toFixed(1)+" "+ex.toFixed(1)+" "+ey.toFixed(1)},g);fade(e,d);
+var l=mk("path",{"class":"tl",d:"M0 0C-3.4 -2 -3.4 -7 0 -10C3.4 -7 3.4 -2 0 0Z",transform:"translate("+ex.toFixed(1)+" "+ey.toFixed(1)+") rotate("+(ang*180/Math.PI+90).toFixed(0)+")"},g);fade(l,d)}
+function build(){if(!tw||getComputedStyle(tw).display==="none")return;seed=11;var tr=document.getElementById("term").getBoundingClientRect(),W=Math.round(tr.width),H=236,GY=146,ch=[].slice.call(document.querySelectorAll("#tchips button")),xs=ch.map(function(b){var r=b.getBoundingClientRect();return r.left-tr.left+r.width/2}),
+n=xs.length,half=n/2,cx=(xs[0]+xs[n-1])/2,i,k,x,e,D=[];
+sv.setAttribute("viewBox","0 0 "+W+" "+H);sv.innerHTML="";
+var df=mk("defs",{}),lg=mk("linearGradient",{id:"mg",x1:0,y1:0,x2:0,y2:1},df);mk("stop",{offset:0,"stop-color":"#fff","stop-opacity":.95},lg);mk("stop",{offset:1,"stop-color":"#fff","stop-opacity":0},lg);
+var mm=mk("mask",{id:"mm",maskUnits:"userSpaceOnUse",x:0,y:GY,width:W,height:H-GY},df);mk("rect",{x:0,y:GY,width:W,height:H-GY,fill:"url(#mg)"},mm);
+var fl=mk("filter",{id:"ripple",x:"-5%",y:"-8%",width:"110%",height:"116%"},df),tb=mk("feTurbulence",{type:"fractalNoise",baseFrequency:"0.012 0.1",numOctaves:1,seed:2,result:"n"},fl);
+if(!rm)mk("animate",{attributeName:"baseFrequency",dur:"11s",values:"0.012 0.1;0.018 0.14;0.012 0.1",repeatCount:"indefinite"},tb);
+mk("feDisplacementMap",{"in":"SourceGraphic",in2:"n",scale:5,xChannelSelector:"R",yChannelSelector:"G"},fl);
+/* symmetric ground */
+var gg=mk("g",{"class":"gg"});mk("path",{"class":"gr",d:"M"+(cx-200)+" "+GY+"q25 -5 50 0q25 5 50 0q25 -5 50 0q25 5 50 0q25 5 50 0q25 -5 50 0q25 5 50 0q25 -5 50 0"},gg);
+mk("path",{"class":"gr",d:"M"+cx+" "+GY+"q1 -9 -2 -13M"+cx+" "+GY+"q3 -10 5 -15"},gg);
+for(k=1;k<=6;k++){var off=k*32+(R()*8-4),h1=6+R()*6,sd;for(sd=-1;sd<=1;sd+=2){var gx=cx+sd*off;mk("path",{"class":"gr",d:"M"+gx.toFixed(1)+" "+GY+"q"+(sd)+" -"+h1.toFixed(0)+" "+(-2*sd)+" -"+(h1+3).toFixed(0)+"M"+gx.toFixed(1)+" "+GY+"q"+(3*sd)+" -"+(h1+2).toFixed(0)+" "+(5*sd)+" -"+(h1+5).toFixed(0)},gg)}}
+[[160,170,.3],[178,130,.22],[198,90,.16]].forEach(function(r,j){var y=r[0],w=r[1],d="M"+(cx-w)+" "+y,s;for(s=0;s<2;s++)d+="q"+(w/4)+" -4 "+(w/2)+" 0q"+(w/4)+" 4 "+(w/2)+" 0";mk("path",{"class":"rp",d:d,style:"opacity:"+r[2]+";animation-delay:-"+j*1.1+"s"},gg)});
+/* the tree: built from mirrored pairs */
+var tg=mk("g",{id:"tg"});
+var tl=mk("path",{"class":"tk",d:"M"+(cx-8)+" "+GY+"C"+(cx-9)+" 128 "+(cx-5)+" 106 "+(cx-3.5)+" 84"},tg),trr=mk("path",{"class":"tk",d:"M"+(cx+8)+" "+GY+"C"+(cx+9)+" 128 "+(cx+5)+" 106 "+(cx+3.5)+" 84"},tg);grow(tl,0);grow(trr,0);
+[[126,-4,3],[112,4,-3],[98,0,2]].forEach(function(b){var e2=mk("path",{"class":"bk",d:"M"+(cx+b[1])+" "+b[0]+"q"+b[2]+" -6 "+(b[2]*.6)+" -12"},tg);fade(e2,.5)});
+for(k=0;k<half;k++)D.push({y0:106-(k%3)*8,t1:.46+R()*.06,t2:.68+R()*.06,l1:16+R()*8,l2:13+R()*7,s:k%2?1:-1,j:[R()*6-3,R()*6-3,R()*6-3,R()*6-3]});
+for(i=0;i<n;i++){x=xs[i];var kk=i<half?i:n-1-i,sg=i<half?1:-1,d=D[kk],c=CM[i],P=[cx,d.y0,cx,62,x,70,x,20],lock=(c==="classified");
+e=mk("path",{"class":"br"+(lock?" lock":""),d:"M"+P[0]+" "+P[1]+"C"+P[2]+" "+P[3]+" "+P[4]+" "+P[5]+" "+P[6]+" "+P[7],"data-c":c},tg);if(!lock)grow(e,.3+kk*.1);
+var e2=mk("path",{"class":"br b2"+(lock?" lock":""),d:"M"+(P[0]+sg*1.5)+" "+(P[1]+1)+"C"+(P[2]+sg*3)+" "+(P[3]+4)+" "+(P[4]-sg*3)+" "+(P[5]-3)+" "+(P[6]+sg*1.5)+" "+(P[7]+2)},tg);if(!lock)fade(e2,.9+kk*.05);
+var p1=bz(d.t1,P),p2=bz(d.t2,P),q1=bz(d.t1+.02,P),q2=bz(d.t2+.02,P),a1=Math.atan2(q1[1]-p1[1],q1[0]-p1[0]),a2=Math.atan2(q2[1]-p2[1],q2[0]-p2[0]);
+twig(tg,p1,a1+d.s*sg*0.9,d.l1,1.1+kk*.07,d.j[0]*sg,d.j[1]);twig(tg,p2,a2-d.s*sg*0.9,d.l2,1.2+kk*.07,d.j[2]*sg,d.j[3]);
+var g=mk("g",{"class":"lf","data-c":c,transform:"translate("+x+" 20)"},tg);
+mk("path",{"class":"lp",d:"M0 0C-10 -5 -10 -18 0 -26C10 -18 10 -5 0 0Z"},g);mk("path",{"class":"vn",d:"M0 -2L0 -21M0 -9L-4 -13M0 -14L4 -18"},g);
+var f=mk("g",{"class":"fl",transform:"translate(0 -12)"},g);for(k=0;k<5;k++)mk("circle",{cx:Math.round(Math.cos(k*1.2566-1.57)*7),cy:Math.round(Math.sin(k*1.2566-1.57)*7),r:5},f);mk("circle",{"class":"c",cx:0,cy:0,r:3.6},f);
+(function(c){g.addEventListener("click",function(){if(window.run)run(c)})})(c)}
+/* mirror reflection in the water (squashed copy of the tree) */
+var mg=mk("g",{mask:"url(#mm)"}),cl=tg.cloneNode(true);cl.removeAttribute("id");cl.setAttribute("class","mirg");cl.setAttribute("transform","translate(0 "+(GY*1.55)+") scale(1 -.55)");
+[].forEach.call(cl.querySelectorAll(".grow,.fin"),function(el){el.classList.remove("grow","fin");el.style.animation="none";el.style.opacity="";el.style.strokeDashoffset="0"});mg.appendChild(cl);
+update()}
+function update(){if(!sv.firstChild)return;var open=missing().length===0;[].forEach.call(sv.querySelectorAll(".lf"),function(g){var c=g.getAttribute("data-c");if(c==="classified"){var was=g.classList.contains("open");g.classList.toggle("open",open);if(open&&!was)g.classList.add("pop")}else g.classList.toggle("on",!!seen[c])});
+[].forEach.call(sv.querySelectorAll('.br[data-c="classified"]'),function(cb){cb.classList.toggle("lock",!open);if(cb.nextElementSibling)cb.nextElementSibling.classList.toggle("lock",!open)})}
+window.treeUpdate=update;
+build();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(build);addEventListener("load",build);
+addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(build,200)})})();
 var tb=document.getElementById("theme");
 tb.onclick=function(){var r=document.documentElement,dark=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=dark?"light":"dark"};
 </script>
